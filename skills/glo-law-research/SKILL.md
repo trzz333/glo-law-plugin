@@ -21,7 +21,7 @@ Two kinds of id are in play. `search_case_names` and `resolve_citation` return c
 - A statute or regulation by citation: `get_statute`. By words: `search_statute_text`. Set `jurisdiction` for statutes, or results mix states. For regulations set `source` to `cfr` (federal) or a state code; Kansas regulations need no `source`.
 - Opinions citing a federal statute section: `find_opinions_citing_statute`. For a state statute, search its number with `search_opinion_text`.
 - An agency's internal policy by number or keyword: `find_agency_policies` with `state`. Today it holds state corrections departments and the Federal Bureau of Prisons (`bop`). These are internal policies, not law.
-- Comparing departments' policies on one topic: `find_agency_policies` with `topic` (grievance, visitation, mail, restrictive-housing, use-of-force) to find them by title, then each by `state` and `number`. Link https://glolaw.org/case-search/corrections-policies/compare?p=<code>:<number>&p=<code>:<number> (two to four), which marks the wording they share. The `compare_policies` prompt gives the same steps.
+- Comparing departments' policies on one topic: `find_agency_policies` with `topic` (grievance, visitation, mail, restrictive-housing, use-of-force) to find them by title, then each by `state` and `number`. GLO Law's website also has a page that shows two to four policies side by side and marks the wording they share. The `compare_policies` prompt gives the same steps.
 - A deadline from a date: `count_deadline`. It covers federal civil and appellate rules, Social Security appeals (SSDI and SSI, by `stage`), Kansas civil procedure and corrections grievances, and the time-counting rules of 47 other states and D.C. For most court rules the person supplies the number of days from the rule or order that sets it; don't guess it.
 - The Kansas bills that changed a statute section: `get_legislative_history`. It holds four areas of Kansas law for 2011 to 2026; call it with no section for the list.
 - What a source covers, its citation forms and counts: `describe_sources`.
@@ -40,4 +40,4 @@ Two kinds of id are in play. `search_case_names` and `resolve_citation` return c
 
 ## Problems with GLO Law
 
-Point the person to https://glolaw.org/feedback?from=connector. No tool sends feedback.
+Point the person to the feedback form on GLO Law's website. No tool sends feedback.
