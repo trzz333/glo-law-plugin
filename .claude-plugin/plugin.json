@@ -2,9 +2,9 @@
   "name": "glo-law",
   "displayName": "GLO Law",
   "description": "Free U.S. legal research for anyone making sense of the legal system: court opinions, statutes, regulations and agency policies, with sources and coverage limits stated.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
-    "name": "Pencil Petition, Inc.",
+    "name": "Eden Bound LLC",
     "email": "info@glolaw.org",
     "url": "https://glolaw.org"
   },
